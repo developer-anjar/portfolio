@@ -1,0 +1,145 @@
+<!-- contact.component.html -->
+
+<section class="contact" id="contact">
+
+  <!-- TITLE -->
+  <div
+    class="contact-title"
+    data-aos="fade-up"
+    data-aos-duration="1000"
+  >
+
+    <p>CONTACT ME</p>
+
+    <h1>
+      Let's Work <span>Together</span>
+    </h1>
+
+  </div>
+
+  <!-- CONTAINER -->
+  <div class="contact-container">
+
+    <!-- LEFT SIDE -->
+    <div
+      class="contact-info"
+      data-aos="fade-right"
+      data-aos-duration="1200"
+    >
+
+      <h2>
+        Have Any Project In Mind?
+      </h2>
+
+      <p>
+        Feel free to contact me for collaborations,
+        freelance projects or full stack web development work.
+      </p>
+
+      <!-- INFO BOX -->
+
+      <div
+        class="info-box"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+
+        <div class="icon">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <div>
+          <h3>Email</h3>
+          <span>anjaralam1115@gmail.com</span>
+        </div>
+
+      </div>
+
+      <div
+        class="info-box"
+        data-aos="fade-up"
+        data-aos-delay="250"
+      >
+
+        <div class="icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <div>
+          <h3>Phone</h3>
+          <span>+91 9529226040</span>
+        </div>
+
+      </div>
+
+      <div
+        class="info-box"
+        data-aos="fade-up"
+        data-aos-delay="400"
+      >
+
+        <div class="icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <div>
+          <h3>Location</h3>
+          <span>Pune, India</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div
+      class="contact-form"
+      data-aos="fade-left"
+      data-aos-duration="1200"
+    >
+
+      <!-- ✅ ANGULAR FORM BINDING -->
+      <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+
+        <!-- NAME -->
+        <input
+          type="text"
+          placeholder="Your Name"
+          formControlName="name"
+        >
+
+        <!-- EMAIL -->
+        <input
+          type="email"
+          placeholder="Your Email"
+          formControlName="email"
+        >
+
+        <!-- SUBJECT -->
+        <input
+          type="text"
+          placeholder="Subject"
+          formControlName="subject"
+        >
+
+        <!-- MESSAGE -->
+        <textarea
+          rows="6"
+          placeholder="Your Message"
+          formControlName="message"
+        ></textarea>
+
+        <!-- BUTTON -->
+        <button type="submit" [disabled]="isSubmitting">
+
+          {{ isSubmitting ? 'SENDING...' : 'SEND MESSAGE' }}
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>

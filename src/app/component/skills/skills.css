@@ -1,0 +1,238 @@
+/* skills.component.css */
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.skills {
+  width: 100%;
+  min-height: 100vh;
+
+  background: #050505;
+
+  padding: 120px 80px;
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.skills-title {
+  text-align: center;
+
+  margin-bottom: 80px;
+}
+
+.skills-title p {
+  color: #ff1e1e;
+
+  font-size: 14px;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 15px;
+}
+
+.skills-title h1 {
+  color: white;
+
+  font-size: 60px;
+
+  font-weight: 800;
+}
+
+.skills-title span {
+  color: #ff1e1e;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.skills-container {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 40px;
+
+  flex-wrap: wrap;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.skill-card {
+  width: 500px;
+
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 0, 0, 0.15);
+
+  border-radius: 30px;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.4s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+
+  border-color: #ff1e1e;
+
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+}
+
+.skill-card h2 {
+  color: white;
+
+  font-size: 30px;
+
+  margin-bottom: 40px;
+
+  position: relative;
+}
+
+.skill-card h2::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -10px;
+
+  width: 60px;
+  height: 3px;
+
+  background: #ff1e1e;
+
+  border-radius: 10px;
+}
+
+/* =========================
+   SKILL
+========================= */
+
+.skill {
+  margin-bottom: 30px;
+}
+
+.skill-info {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 12px;
+}
+
+.skill-info span {
+  color: white;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+.skill:hover .skill-info span {
+  color: #ff4d4d;
+}
+
+/* =========================
+   BAR
+========================= */
+
+.skill-bar {
+  width: 100%;
+  height: 10px;
+
+  background: #1a1a1a;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   PROGRESS
+========================= */
+
+.skill-progress {
+  height: 100%;
+
+  background: linear-gradient(
+    to right,
+    #ff1e1e,
+    #ff4d4d
+  );
+
+  border-radius: 20px;
+
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+
+  transition: width 2s ease;
+}
+
+/* WIDTHS */
+
+.html {
+  width: 95%;
+}
+
+.css {
+  width: 90%;
+}
+
+.js {
+  width: 85%;
+}
+
+.angular {
+  width: 88%;
+}
+
+.java {
+  width: 85%;
+}
+
+.spring {
+  width: 80%;
+}
+
+.api {
+  width: 82%;
+}
+
+.mysql {
+  width: 75%;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .skills {
+    padding: 80px 20px;
+  }
+
+  .skills-title h1 {
+    font-size: 40px;
+  }
+
+  .skill-card {
+    width: 100%;
+
+    padding: 30px 20px;
+  }
+}

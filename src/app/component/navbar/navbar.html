@@ -1,0 +1,46 @@
+<!-- navbar.component.html -->
+
+<nav class="navbar">
+
+  <!-- LOGO -->
+  <div class="logo">
+
+    <h1>AA</h1>
+
+    <h2>
+      ANJAR
+      <span>ALAM</span>
+    </h2>
+
+  </div>
+
+  <!-- NAV LINKS -->
+  <ul class="nav-links" [class.active]="menuOpen">
+
+    <li><a href="/">HOME</a></li>
+
+    <li><a href="#about">ABOUT</a></li>
+
+    <li><a href="#skills">SKILLS</a></li>
+
+    <li><a href="#projects">PROJECTS</a></li>
+
+    <li><a href="#contact">CONTACT</a></li>
+
+  </ul>
+
+  <!-- BUTTON -->
+  <a href="#contact">
+    <button class="talk-btn">
+    LET'S TALK
+  </button>
+  </a>
+
+  <!-- MOBILE MENU -->
+  <div class="menu-btn" (click)="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+</nav>
